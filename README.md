@@ -33,6 +33,8 @@ Every style can be changed afterwards: height, distance between posts, sizes, ha
 
 Choose your terrain under **Stand on** and every post stands on it.
 
+Prefer to build it with Geometry Nodes? [A fence that follows hills with upright posts](https://magfg2020-sudo.github.io/people-silhouettes/fence-on-hills.html): steps and a free .blend file.
+
 ## Good to know
 
 - Posts always stand on corners, and evenly in between.
