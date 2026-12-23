@@ -1,0 +1,38 @@
+Railings and fences along any edge: click from corner to corner and they are there. Change the style, height or spacing whenever you like.
+
+**Draw with clicks.** Press *Draw with Clicks* and click the corners of a balcony, terrace, stairs or garden. Clicks near a corner of an object snap to it. Click the first point again to close the loop.
+
+**Along what you already have.** Select curves, or edges of a mesh in Edit Mode, and press *Along Selection*.
+
+### What's included
+
+- Six styles: upright bars, cables, glass, picket fence, ranch fence, board fence
+- Posts on every corner and evenly in between
+- *Largest gap*: the openings between bars or boards never get wider than you set
+- Slopes and stairs: posts and bars stay upright, the handrail follows
+- *Stand on*: every post stands on your terrain
+- Edit the path later and the railing follows
+- *Sideways* moves the railing in from the edge, *Posts go down* makes longer posts
+- *Make Plain Mesh* when you want to model on by hand
+
+Clean closed meshes with UVs in metres and simple materials. Put your own materials in the three slots and they stay when you change settings.
+
+### How to use it
+
+1. Open the sidebar in the 3D Viewport (N) and choose the *Railings* tab.
+2. Choose a style and press *Draw with Clicks*.
+3. Click from corner to corner. Backspace removes the last point, Enter or right click finishes, Esc cancels.
+
+### Good to know
+
+- To move a railing, move its path (*Edit Path* selects it).
+- A path you edit in Edit Mode updates the railing when you leave Edit Mode.
+- No gates and no decorative ironwork.
+- Sizes assume that your scene is in real units: 1 Blender unit is 1 m at the default unit scale.
+- The sizes are starting points, not building advice. Check the rules where you build.
+
+The people in the pictures are from Scale People, another free add-on, and are not included.
+
+Free for personal and commercial work. No account and no internet connection needed.
+
+Source and issues: https://github.com/magfg2020-sudo/railings-fences
