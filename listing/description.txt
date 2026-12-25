@@ -1,6 +1,6 @@
 Railings and fences along any edge: click from corner to corner and they are there. Change the style, height or spacing whenever you like.
 
-**Draw with clicks.** Press *Draw with Clicks* and click the corners of a balcony, terrace, stairs or garden. Clicks near a corner of an object snap to it. Click the first point again to close the loop.
+**Draw with clicks.** Press *Draw with Clicks* and click the corners of a balcony, terrace, stairs or garden. A dot shows where the point will land, and points near a corner of an object snap to it. Hold the button to drag a point to its place. Click the first point again to close the loop.
 
 **Along what you already have.** Select curves, or edges of a mesh in Edit Mode, and press *Along Selection*.
 

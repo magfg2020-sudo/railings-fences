@@ -8,18 +8,18 @@ A free Blender add-on that builds railings and fences along any edge: click from
 
 Blender 4.2 or newer.
 
-1. Download [`railings_fences-1.0.0.zip`](release/railings_fences-1.0.0.zip) (don't unpack it).
+1. Download [`railings_fences-1.1.0.zip`](release/railings_fences-1.1.0.zip) (don't unpack it).
 2. Drag it into Blender, or use *Edit > Preferences > Get Extensions > ⌄ > Install from Disk*.
 
 ## Use
 
 1. Press **N** in the 3D Viewport and open the **Railings** tab.
 2. Choose a style and press **Draw with Clicks**.
-3. Click from corner to corner. Clicks near a corner of an object snap to it. Click the first point again to close the loop. Backspace removes the last point, Enter or right click finishes, Esc cancels.
+3. Click from corner to corner. A dot shows where the point will land, and points near a corner of an object snap to it. Hold the button to drag a point to its place. Click the first point again to close the loop. Backspace removes the last point, Enter or right click finishes, Esc cancels.
 
 | Button | What it does |
 |---|---|
-| Draw with Clicks | A railing along the points you click. |
+| Draw with Clicks | A railing along the points you click or drag. |
 | Along Selection | A railing along selected curves, or along selected edges in Edit Mode. |
 | Straight Piece | 4 m at the 3D cursor. |
 | Edit Path | Selects the path to change it. The railing follows when you leave Edit Mode. |

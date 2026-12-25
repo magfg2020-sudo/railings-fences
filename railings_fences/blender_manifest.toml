@@ -1,6 +1,6 @@
 schema_version = "1.0.0"
 id = "railings_fences"
-version = "1.0.0"
+version = "1.1.0"
 name = "Railings and Fences"
 tagline = "Click along an edge to get a railing or a fence"
 maintainer = "Silhouette People"
